@@ -1,0 +1,19 @@
+{
+  "exportado_em": "2026-07-11T20:56:47.363Z",
+  "fatos_permanentes": [],
+  "licoes_aprendidas": [],
+  "historico": [
+    {
+      "id": 1,
+      "role": "user",
+      "conteudo": "ola",
+      "timestamp": "2026-07-11T20:56:29.314Z"
+    },
+    {
+      "id": 2,
+      "role": "assistant",
+      "conteudo": "Olá! Como posso ajudar você hoje?",
+      "timestamp": "2026-07-11T20:56:29.328Z"
+    }
+  ]
+}

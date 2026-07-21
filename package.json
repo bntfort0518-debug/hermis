@@ -1,0 +1,21 @@
+﻿{
+  "name": "hermis",
+  "version": "0.1.0",
+  "description": "Hermis - CLI com memoria persistente via SQLite",
+  "main": "src/index.js",
+  "type": "commonjs",
+"bin": {
+    "hermis": "src/cli.js"
+  },
+  "scripts": {
+    "migrate": "node src/migrations/migrate.js",
+    "start": "node src/cli.js",
+    "test": "node src/db/test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
